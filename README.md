@@ -1,16 +1,18 @@
-# Hi! I'm Natacha Galmiche, a PhD candidate in Machine Learning!
+# Hi! I'm Natacha Galmiche, a researcher in Machine Learning!
 
 ### About me
 
-I am currently **a PhD candidate in the [machine learning group](https://www.uib.no/en/rg/ml/130730/machine-learning-group)** of the University of Bergen (Norway). Before that, **I studied mathematics and computer science** in Toulouse (France), with 2 complementary master's programs in High-Performance Computing, Big Data and Machine Learning. **My preferred programming language is python**, but I also did some development for example in javascript for a web-based application.
+I am currently a **machine learning researcher** at the University of Bergen (Norway) in [Michoel's group](https://cbu.w.uib.no/michoel-group/). Before that, I was a **PhD candidate in the [machine learning group](https://www.uib.no/en/rg/ml/130730/machine-learning-group)** of the University of Bergen. **I studied mathematics and computer science** in Toulouse (France), with 2 complementary master's programs in High-Performance Computing, Big Data and Machine Learning. **My preferred programming language is python**, but I also did some development for example in javascript for a web-based application.
 
 On my GitHub profile, you can see most of **my research and teaching projects**.
 
 ### Research
 
+As a researcher, I develop machine learning methods for biogenetics and my current project's objective is to identify new treatment targets (proteins) in neuropsychiatric disorders using causal machine learning.
+
 My main PhD project aims at **clustering time-series data in the context of ensemble weather prediction**. From there, I became more and more interested in research questions related to clustering in general, notably **taking into account the uncertainty on the number of clusters** ([PersiGraph](https://github.com/nglm/persigraph) and [GraphApp](https://github.com/nglm/graphapp)), **cluster validity indices** (**[PyCVI](https://github.com/nglm/pycvi)** and [ClusterExp](https://github.com/nglm/clusterexp)) as well as the impact of different distance metrics on the training and evaluation of machine learning models.
 
-While doing an internship at the Nansen Center in Bergen (Norway) in 2019, I also carried out research on machine learning applied to ocean inverse problems, using **Self-Organising Maps and Hidden Markov Models** to infer subsurface data from surface data ([SubMAPP](https://github.com/nglm/submapp)).
+While doing an internship at the [Nansen Center](https://nersc.no/nansensenteret/) in Bergen (Norway) in 2019, I also carried out research on machine learning applied to ocean inverse problems, using **Self-Organising Maps and Hidden Markov Models** to infer subsurface data from surface data ([SubMAPP](https://github.com/nglm/submapp)).
 
 ### Teaching
 
