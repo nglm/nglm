@@ -8,7 +8,7 @@ On my GitHub profile, you can see most of **my research and teaching projects**.
 
 ### Research
 
-As a researcher, I develop machine learning methods for biogenetics and my current project's objective is to identify new treatment targets (proteins) in neuropsychiatric disorders using causal machine learning.
+As a researcher, I develop machine learning methods for biogenetics and my current project's objective is to identify new treatment targets (proteins) in neuropsychiatric disorders using causal machine learning. My main source of data is [UK Biobank](https://www.ukbiobank.ac.uk/) and [UK Biobank Pharma Proteomics Project (UKB-PPP)](https://www.synapse.org/Synapse:syn51364943/wiki/622119). In this context, I have developed a small package for efficient, robust and practical downloading of UKB-PPP data ([UKB PPP Download](https://github.com/nglm/ukbppp_dl)).
 
 My main PhD project aims at **clustering time-series data in the context of ensemble weather prediction**. From there, I became more and more interested in research questions related to clustering in general, notably **taking into account the uncertainty on the number of clusters** ([PersiGraph](https://github.com/nglm/persigraph) and [GraphApp](https://github.com/nglm/graphapp)), **cluster validity indices** (**[PyCVI](https://github.com/nglm/pycvi)** and [ClusterExp](https://github.com/nglm/clusterexp)) as well as the impact of different distance metrics on the training and evaluation of machine learning models.
 
